@@ -79,3 +79,7 @@ con un ROS 2 en miniatura dentro de un proceso (`windows/ros_shim/`). No es ROS 
 | Una carpeta en OneDrive va lenta | Clona fuera de OneDrive (p. ej. `C:\taller`) |
 
 Origen y licencias: [`ORIGEN.md`](ORIGEN.md). Las mallas 3D del robot son CC BY-NC-SA 4.0: solo uso no comercial.
+
+## Autoría
+
+Desarrollado por **David** ([`david2526IA`](https://github.com/david2526IA)) y publicado y mantenido por **Bravo Robots** ([organización en GitHub](https://github.com/Bravo-Robots)).
